@@ -6,3 +6,4 @@ __pycache__/
 kaggle.json
 data/*
 !data/README.md
+outputs/
